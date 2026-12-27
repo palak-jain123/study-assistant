@@ -1,6 +1,7 @@
 # StudyMind
 
 A study assistant that answers questions from PDFs and YouTube lectures, creates notes and builds quizzes.
+
 **🚀 Live demo:** https://study-assistant-g8mswpcndcmuf3yfewtev9.streamlit.app/
 ## Features
 - Upload a PDF or subtitle file, or paste a YouTube link
