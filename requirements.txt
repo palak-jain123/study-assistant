@@ -1,0 +1,7 @@
+streamlit
+chromadb
+google-genai
+pydantic
+pypdf
+python-dotenv
+youtube-transcript-api
