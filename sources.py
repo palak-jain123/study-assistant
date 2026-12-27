@@ -17,8 +17,11 @@ def video_id(url):
 
 
 def from_pdf(data, size=1200, overlap=200):
+    pages = PdfReader(io.BytesIO(data)).pages
+    if len(pages) > 30:
+        raise ValueError(f"This PDF has {len(pages)} pages. Please upload up to 30 pages.")
     chunks = []
-    for number, page in enumerate(PdfReader(io.BytesIO(data)).pages, 1):
+    for number, page in enumerate(pages, 1):
         text = (page.extract_text() or "").strip()
         for i in range(0, len(text), size - overlap):
             chunks.append({"text": text[i:i + size], "label": f"Page {number}", "start": None})

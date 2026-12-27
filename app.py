@@ -26,6 +26,7 @@ def load(chunks, url=None):
 
 
 with st.expander("Choose study material", expanded="chunks" not in s):
+    st.caption(" upload PDFs of up to 30 pages.")
     kind = st.radio("Source", ["PDF", "YouTube link", "Subtitle file"], horizontal=True)
     if kind == "YouTube link":
         source = st.text_input("YouTube link")
